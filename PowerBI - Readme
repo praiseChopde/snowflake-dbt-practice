@@ -1,0 +1,7 @@
+Power BI fundamentals learned:
+
+Working in different workspaces have different rules and limitations. For example, personal or co-opporate workspaces that are linked to your work account have higher priviledges/subscriptions like GiB limit in this instance where I faced a lot of
+problems publishing a semantic model.
+
+Well first of all, Gib stands for Gibibyte which is basically the size of the file and if it exceeds that limit like 1 Gib the file will be uploaded but then the data in that semantic model file will not be present. It will show a red triangle warning that
+data does not exist so the file is uploaded nonetheless but then there is no data.
