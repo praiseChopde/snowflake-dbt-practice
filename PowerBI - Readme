@@ -5,3 +5,9 @@ problems publishing a semantic model.
 
 Well first of all, Gib stands for Gibibyte which is basically the size of the file and if it exceeds that limit like 1 Gib the file will be uploaded but then the data in that semantic model file will not be present. It will show a red triangle warning that
 data does not exist so the file is uploaded nonetheless but then there is no data.
+
+
+There was a refresh schedule time of every 12 hours which could be changed to whatever timezone you are in. For example, remain in UTC and change the refresh frequency to a daily limit at 6:30 am every morning. 
+
+I also worked with DAX views which basically stands for Data Analysis Expressions and it is similar to the calculations and formulas in excel sheets. Not only I used code to test of the tables that were imported from Snowflake but they can also be used 
+to run mathematical calculations but instead of cells in excel DAX just uses the columns from the tables so it is a good check after you have created the files.
