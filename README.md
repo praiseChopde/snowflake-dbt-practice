@@ -15,3 +15,9 @@ After Extraction the data is loaded into these warehouses where you get the data
 
 
 So basically the advantages ELT has over ETL are a lot but the biggest in my opinion is that in ELT you can extract the raw data and immediately load that into a software or warehouse like Snowflake or BigQuery or RedShift and with such a high computational power that warehouse can handle insane amounts of large data which can be queried easily before it gets transformed. This was not possible in the traditional ETL process because you had to wait for the data to be transformed before it was loaded and you could not query or look at the data for any analysis purposes so this is the biggest advantage I have learned that ELT has over ETL.
+
+
+
+
+
+DBT has version control transformation designs which helps the raw data to be cleaned and then fully structured and clean so that it is organized and kept professional for analytics purposes. It also has automations where you can see the most up to date data in the transformation layer where the data is available for analysis. DBT also has a lot of comprehensive testing tools to make sure that the data transformed is fully tested before it is officially ready or pushed to prod. 
